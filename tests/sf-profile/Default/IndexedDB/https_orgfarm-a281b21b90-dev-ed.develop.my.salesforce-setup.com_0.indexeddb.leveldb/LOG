@@ -1,0 +1,6 @@
+2026/02/23-18:21:03.167 a3c0 Reusing MANIFEST C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.my.salesforce-setup.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/23-18:21:03.168 a3c0 Recovering log #25
+2026/02/23-18:21:03.178 a3c0 Reusing old log C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.my.salesforce-setup.com_0.indexeddb.leveldb/000025.log 
+2026/02/23-18:21:08.867 a3c0 Level-0 table #31: started
+2026/02/23-18:21:08.902 a3c0 Level-0 table #31: 1905299 bytes OK
+2026/02/23-18:21:08.907 a3c0 Delete type=0 #25

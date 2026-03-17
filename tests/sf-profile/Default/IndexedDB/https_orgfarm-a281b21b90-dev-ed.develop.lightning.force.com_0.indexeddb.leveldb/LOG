@@ -1,0 +1,6 @@
+2026/03/15-08:41:08.346 584c Reusing MANIFEST C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000534
+2026/03/15-08:41:08.350 584c Recovering log #535
+2026/03/15-08:41:08.364 584c Reusing old log C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/000535.log 
+2026/03/15-08:41:11.655 5154 Level-0 table #548: started
+2026/03/15-08:41:11.716 5154 Level-0 table #548: 2519752 bytes OK
+2026/03/15-08:41:11.722 5154 Delete type=0 #535

@@ -1,0 +1,385 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "manage-orders-in-shopping-portal;verify-products-are-present-in-prdoduct-catalog-page",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Verify products are present in prdoduct catalog page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1241457900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User is on th product catalog page",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 673684199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User view the list of products",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7201198
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "User should see all availble product displayed",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5076299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 615567099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 3
+          },
+          {
+            "name": "@regression",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "manage-orders-in-shopping-portal;verify-user-can-add-products-to-cart",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Verify user can add products to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1477722999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "User is on th product catalog page",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 565892299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "User adds a \"4K Monitor1\" products to the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:25"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5095936599,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\Hemanth.Rajagopal\\Playwright Automation\\node_modules\\@cucumber\\cucumber\\lib\\time.js:64:20)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "The product \"4K Monitor\" should be added to the cart sucessfully",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:33"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 526274599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "manage-orders-in-shopping-portal;verify-user-can-add-products-to-cart",
+        "keyword": "Scenario Outline",
+        "line": 23,
+        "name": "Verify user can add products to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1459958899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "User is on th product catalog page",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 639416599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User adds a \"Business Laptop\" products to the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 404660200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "The product \"Business Laptop\" should be added to the cart sucessfully",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 158026298
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 593007999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@P2",
+            "line": 15
+          },
+          {
+            "name": "@parameterisation",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "manage-orders-in-shopping-portal;verify-user-can-add-products-to-cart",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Verify user can add products to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1522265199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "User is on th product catalog page",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 827956199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User adds a \"Gaming Headset\" products to the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 299415700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "The product \"Gaming Headset\" should be added to the cart sucessfully",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 103009399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 610953000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@P2",
+            "line": 15
+          },
+          {
+            "name": "@parameterisation",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "manage-orders-in-shopping-portal;verify-user-can-add-products-to-cart",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Verify user can add products to cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1603895499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "User is on th product catalog page",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 444873399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "User adds a \"Desk Lamp\" products to the cart",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 409246299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "The product \"Desk Lamp\" should be added to the cart sucessfully",
+            "match": {
+              "location": "features\\stepDefinitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 150538698
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 631295299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@P2",
+            "line": 15
+          },
+          {
+            "name": "@parameterisation",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "manage-orders-in-shopping-portal",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Manage Orders in Shopping Portal",
+    "tags": [],
+    "uri": "features\\PlacingOrder.feature"
+  }
+]

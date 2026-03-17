@@ -1,0 +1,22 @@
+2026/03/15-08:40:27.754 1a14 Reusing MANIFEST C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000534
+2026/03/15-08:40:27.758 1a14 Recovering log #535
+2026/03/15-08:40:27.771 1a14 Reusing old log C:\Users\Hemanth.Rajagopal\Playwright Automation\tests\sf-profile\Default\IndexedDB\https_orgfarm-a281b21b90-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/000535.log 
+2026/03/15-08:40:32.064 1a14 Compacting 1@1 + 7@2 files
+2026/03/15-08:40:32.210 1a14 Generated table #538@1: 719 keys, 2601068 bytes
+2026/03/15-08:40:32.446 1a14 Generated table #539@1: 1050 keys, 3145554 bytes
+2026/03/15-08:40:32.690 1a14 Generated table #540@1: 1037 keys, 3150760 bytes
+2026/03/15-08:40:32.910 1a14 Generated table #541@1: 1490 keys, 3211616 bytes
+2026/03/15-08:40:33.263 1a14 Generated table #542@1: 1133 keys, 3176630 bytes
+2026/03/15-08:40:33.552 1a14 Generated table #543@1: 1369 keys, 3187283 bytes
+2026/03/15-08:40:33.687 1a14 Generated table #544@1: 2504 keys, 2880459 bytes
+2026/03/15-08:40:33.725 1a14 Generated table #545@1: 1970 keys, 69004 bytes
+2026/03/15-08:40:33.725 1a14 Compacted 1@1 + 7@2 files => 21422374 bytes
+2026/03/15-08:40:33.735 1a14 compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/03/15-08:40:33.737 1a14 Delete type=2 #527
+2026/03/15-08:40:33.737 1a14 Delete type=2 #528
+2026/03/15-08:40:33.738 1a14 Delete type=2 #529
+2026/03/15-08:40:33.739 1a14 Delete type=2 #530
+2026/03/15-08:40:33.740 1a14 Delete type=2 #531
+2026/03/15-08:40:33.741 1a14 Delete type=2 #532
+2026/03/15-08:40:33.741 1a14 Delete type=2 #533
+2026/03/15-08:40:33.743 1a14 Delete type=2 #536
